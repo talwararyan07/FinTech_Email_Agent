@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+celery
+redis
+pandas
+pyarrow
+pydantic
+resend
+python-json-logger
+pyautogen==0.2.35
+python-dotenv
+sqlalchemy
+slowapi
